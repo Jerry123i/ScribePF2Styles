@@ -1,0 +1,139 @@
+fonts(
+Bruno+Ace+SC:wght@400
+)
+fonts(
+Roboto:ital,wght@0,400;0,700;1,400;1,700
+)
+
+css (
+
+    .content p{
+        font-family: 'Roboto';
+    }
+    a{
+        color:#128721;
+    }
+    .content li{
+        font-family: 'Roboto';
+    }
+
+    .head p{
+        font-style: normal;
+        font-family: 'Roboto';
+    }
+
+    .head{
+        border: solid #2d4e69;
+        background: #2d4e69;
+        color: #fefefe;
+    }
+    .head hr{
+        background: white;
+        border-top-color: white;
+        border-bottom-color:white;
+    }
+    .head h1{
+        font-family:'Bruno Ace SC';
+        text-transform: uppercase;
+        padding: 8px;
+        font-weight: bold;
+    }
+    .head h2{
+        font-family:'Bruno Ace SC';
+    }
+    .content h1 {
+        font-family: 'Bruno Ace SC', monospace;
+        font-weight: 400;
+        font-size: 18px;
+        color: #2d4e69;
+        background-color: #c3e7ef;
+        padding: 6px 8px 4px;
+        border-radius: 0px 6px 6px 0px;
+        border-left: 8px solid #2d4e69;
+        margin: 1px 0;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        
+    }
+
+    .content h2 {
+        font-weight: bold;
+        font-family:'Bruno Ace SC';
+        color:#2d4e69;
+    }
+    .content h3 {
+        font-weight: bold;
+        font-variant: none;
+        transform: scaleX(0.8);
+        transform-origin: left center;
+        letter-spacing: 0.1rem;
+        color:#2d4e69;
+        font-family:'Bruno Ace SC';
+
+    }
+    .head h3{
+        color:#fefefe;
+    }
+    .left{
+        color:#2d4e69;
+        border-right: 1px solid #2d4e69;
+    }
+    .right{
+        color:#2d4e69;
+        border-left: 1px solid #2d4e69;
+    }
+    .content h4{
+        color:white;
+        background-color:#2d4e69;
+        border-radius: 0px;
+        font-family:'Bruno Ace SC';
+    }
+    .pf-trait{
+        background:#2d4e69;
+        border-color:#c3e7ef;
+    }
+    .pf-trait-uncommon
+    {
+        background: #98503c;
+    }
+    .pf-trait-rare {
+    background: #002564;
+    }
+    .info{
+        background:#2d4e69;
+        border-radius: 10px;
+    }
+    .rules{
+        background:#cfbbd3;
+        border-radius:0px;
+    }
+    .note{
+        color:#2d4e69;
+        background:#cfbbd3;
+        border-radius:0px;
+    }
+    .math{
+        background:#c3e7ef66;
+        border-top: 2px solid #2d4e69;
+        border-bottom: 2px solid #2d4e69;
+    }
+    .page thead tr th{
+        background:#2d4e69;
+    }
+    .page tbody tr:nth-child(odd){
+        background:#dcdddf;
+    }
+    .page tbody tr:nth-child(even){
+        background:white;
+    }
+    .tfoot{
+        background:#f2f2f3;
+    }
+    .title h1 {
+        background: #c3e7ef;
+        color:#2d4e69;
+        border:3px solid #2d4e69;
+        font-family:'Bruno Ace SC';
+        border-style: none none solid none;
+    }
+)

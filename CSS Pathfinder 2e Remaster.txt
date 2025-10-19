@@ -1,0 +1,57 @@
+css (
+
+    .head{
+        border: solid #e7d9b4;
+        background: #e7d9b4;
+        color: #002a16 !important;
+    }
+    .head hr{
+        background: #170f03;
+        border-top-color:#170f03;
+        border-bottom-color:#170f03;
+    }
+    .content h1 {
+        color:  #002a16 !important;
+    }
+    .content h2 {
+        font-family: 'ff-good-web-pro';
+        font-weight: bold;
+        color: #4e1b0e;
+    }
+    .content h3 {
+        font-family: 'ff-good-web-pro';
+        font-weight: bold;
+        font-variant: none;
+        transform: scaleX(0.8);
+        transform-origin: left;
+        letter-spacing: 0.1rem;
+        color:#015c4d;
+    }
+    .head h3{
+        color:#002a16;
+    }
+    .left{
+        color:#4e1b0e;
+    }
+    .right{
+        color:#4e1b0e;
+    }
+    .page thead tr th{
+        background:#002a16;
+    }
+    .note{
+        background:#e7d9b4;
+    }
+    .info{
+        background:#002a16;
+        border:0.165rem solid #b19d74;
+        border-radius: 0rem;
+    }
+    .info .column + .column {
+        border-left: 2px solid #b19d74;
+    }
+    .title h1 {
+        background: #002a16;
+    }
+    
+)
